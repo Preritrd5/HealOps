@@ -83,3 +83,6 @@ Follow these steps to set up the project locally.
 
 ---
 
+## Project case study
+
+For additional project context, see the [HealOps case study](https://preritrd.vercel.app/projects/healops) in Prerit R Deyagond's developer portfolio.
